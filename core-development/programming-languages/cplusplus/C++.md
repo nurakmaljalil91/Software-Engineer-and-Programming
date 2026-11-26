@@ -27,6 +27,7 @@ g++ main.cpp -o main
 - [[Install GCC with MSYS2]]
 ## Learn More
 
+- [[Stack vs Heap in C++]]
 - [[Pointers in C++ or C]]
 - [[Pass By Reference VS Pass By Value]]
 - [[Friend Class in C++]]
