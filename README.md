@@ -34,6 +34,7 @@ SORT file.name ASC
 - [[SOLID Principle]] - Five Object-Oriented design guidelines that help develop software that's easier to maintain, understand and extend. 
 - [[Outbox Pattern]] 
 - [[Monad in CSharp]] - Functional design pattern for safe composition, chaining, and railway-oriented error handling. 
+- [[Agentic Development]] - Core building blocks of AI-driven engineering: Agents, Models, Skills, MCP, and Plugins.
 
 ### Algorithms & Data Structures
 - [[Algorithms]] Review of fundamental algorithms and data‑structure patterns.
